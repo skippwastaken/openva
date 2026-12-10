@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+notes.txt
+assistant.log
+dev_token.txt
+dev_requests.log
+settings.json
+settings.json.tmp
+memory.json
+reminders.json
+*.tmp
+speech_hints.json

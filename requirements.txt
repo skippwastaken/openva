@@ -1,0 +1,11 @@
+numpy
+sounddevice
+openwakeword
+faster-whisper
+comtypes
+pystray
+pillow
+pywinauto
+pycaw
+# only needed if you set BRAIN = "api" in config.py:
+anthropic
